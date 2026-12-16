@@ -82,7 +82,6 @@ REST-API-Testing-Postman/
 ├── Postman/
 ├── Documentation/
 ├── Screenshots/
-└── README.md
 ```
 
 ## How to Run the Project
